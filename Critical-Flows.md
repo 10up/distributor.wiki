@@ -1,2 +1,3 @@
-Welcome to the distributor wiki!
-
+| User Type | Flow Area                             | Flow Name                                                                     | Testing Instruction                                                                                                                                                                        | Status |
+|-----------|---------------------------------------|-------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|
+| Merchant  | Installation  | Can activate the plugin without any error   | [Refer](https://github.com/woocommerce/woocommerce-square/wiki/Testing-instructions-for-critical-flows-WooCommerce-Square#can-activate-the-plugin-without-any-error)                       | ✅      |
