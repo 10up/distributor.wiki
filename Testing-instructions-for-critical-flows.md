@@ -1,6 +1,4 @@
-### Can activate the plugin without any error
-
-The plugin should be installed and activated without any error or trouble.
+### Register Distributor
 
 **Test Steps**
 1. Open Site
