@@ -35,3 +35,45 @@ https://distributorplugin.com/
 The plugin should be installed and activated without any error or trouble
 
 ---
+
+**Check distributor extension related tabs and settings should appear**
+
+**Test steps:**
+
+1. Goto Wp-admin
+2. Navigate the Distributor tab
+
+
+**Expected Result**
+
+Distributor tabs should appear as expected.
+
+<details>
+  <summary>Screenshot</summary>
+
+![image](https://github.com/10up/distributor/assets/67687255/e1375e79-c814-4261-8ce8-c53452a79592)
+
+</details>
+---
+
+Setting > Override Author Byline
+
+**Test steps**
+
+1 Go to wp-admin
+2. Navigate to distributor > settings
+3. check mark for enable/disable
+4. save changes"
+
+**Expected Result**
+
+If enabled For linked distributed posts, replace the author name and link with the original site name and link.
+
+<details>
+  <summary>Screenshot</summary>
+
+![image](https://github.com/10up/distributor/assets/67687255/7350f85d-aae4-42ce-8bf0-401563da5e01)
+
+</details>
+
+---
