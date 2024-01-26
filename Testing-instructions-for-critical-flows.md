@@ -61,10 +61,10 @@ Distributor tabs should appear as expected.
 
 **Test steps**
 
-1 Go to wp-admin
-2. Navigate to distributor > settings
-3. check mark for enable/disable
-4. save changes
+1. Go to wp-admin
+1. Navigate to distributor > settings
+1. check mark for enable/disable
+1. save changes
 
 **Expected Result**
 
