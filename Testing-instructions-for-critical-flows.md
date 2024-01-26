@@ -64,7 +64,7 @@ Distributor tabs should appear as expected.
 1 Go to wp-admin
 2. Navigate to distributor > settings
 3. check mark for enable/disable
-4. save changes"
+4. save changes
 
 **Expected Result**
 
