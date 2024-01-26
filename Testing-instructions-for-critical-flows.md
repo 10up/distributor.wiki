@@ -54,6 +54,7 @@ Distributor tabs should appear as expected.
 ![image](https://github.com/10up/distributor/assets/67687255/e1375e79-c814-4261-8ce8-c53452a79592)
 
 </details>
+
 ---
 
 Setting > Override Author Byline
