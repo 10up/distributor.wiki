@@ -79,7 +79,7 @@ If enabled For linked distributed posts, replace the author name and link with t
 
 ---
 
-Setting > Media Handling
+### Setting > Media Handling
 
 **Test steps**
 
@@ -167,7 +167,7 @@ Should be able to access the External Connection settings without errors, and th
 
 ### Distribute post
 
-Test steps:
+**Test steps:**
 
 1. Goto wp-admin dashboard
 2. Goto post
