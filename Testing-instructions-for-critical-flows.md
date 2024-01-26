@@ -21,7 +21,7 @@ https://distributorplugin.com/
 
 ---
 
-Can activate the plugin without any error
+### Can activate the plugin without any error
 
 **Test steps:**
 1. Download the Plugin from Distributor
