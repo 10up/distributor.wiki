@@ -17,7 +17,7 @@ https://distributorplugin.com/
 
 ![image](https://github.com/10up/distributor/assets/67687255/51b77e91-0e52-406d-a8e2-9db2d9c43e75)
 
-<details>
+</details>
 
 ---
 
