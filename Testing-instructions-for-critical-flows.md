@@ -57,7 +57,7 @@ Distributor tabs should appear as expected.
 
 ---
 
-Setting > Override Author Byline
+### Setting > Override Author Byline
 
 **Test steps**
 
