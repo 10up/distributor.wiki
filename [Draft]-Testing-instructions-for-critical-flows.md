@@ -36,7 +36,7 @@ The plugin should be installed and activated without any error or trouble
 
 ---
 
-**Check distributor extension related tabs and settings should appear**
+### Check distributor extension related tabs and settings should appear
 
 **Test steps:**
 
