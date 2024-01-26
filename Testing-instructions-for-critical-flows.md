@@ -78,3 +78,112 @@ If enabled For linked distributed posts, replace the author name and link with t
 </details>
 
 ---
+
+Setting > Media Handling
+
+**Test steps**
+
+1 Go to wp-admin
+2. Navigate to distributor > settings
+3. Select > Process the featured image only (default)
+4. Save changes
+
+**Expected Result**
+
+It should be distributed feature image only
+
+<details>
+  <summary>Screenshot</summary>
+
+![image](https://github.com/10up/distributor/assets/67687255/84ee62d5-8066-4276-af29-7759d8cab560)
+
+</details>
+
+---
+
+### Setting > Registration Key
+
+**Test steps**
+
+1. Enter the email and registration key which you've received by email (step 1)
+
+**Expected Result**
+
+Verify that the entered email and registration key combination correspond to the provided registration details.
+
+---
+
+### External Connection > Authentication method > username / password
+
+**Test steps**
+
+1. Go to wp-admin
+2. Navigate to distributor > external connection
+3. Click on "Add new"
+4. Enter external connection name
+5. Enter site name for connection (make sure site installed distributor plugin)
+6. Click on authorization connection
+7. Clik on "manually setup connection" if you want to setup mannuly"
+
+**Expected Result**
+
+Should be able to access the External Connection settings without errors, and the status should be verified.
+
+<details>
+  <summary>Screenshot</summary>
+
+![image](https://github.com/10up/distributor/assets/67687255/299fbca2-4271-4f09-adc5-08e567d22674)
+
+</details>
+
+---
+
+
+### External Connection > Authentication method > [wordpress.com](http://wordpress.com/) application
+
+**Test steps**
+
+1. Go to wp-admin
+2. Navigate to distributor > external connection
+3. Click on "Add new"
+4. Enter an external connection name
+5. Enter the site name for the connection (make sure the site installed the distributor plugin)
+6. Select authentication method ( username/password)
+7. Click on the authorization connection
+8. Clik on "manually setup connection" if you want to setup manually"
+
+**Expected Result**
+
+Should be able to access the External Connection settings without errors, and the status should be verified.
+
+<details>
+  <summary>Screenshot</summary>
+
+![image](https://github.com/10up/distributor/assets/67687255/c1f8bf73-ed37-4900-9d1e-90449fc8af98)
+
+</details>
+
+---
+
+### Distribute post
+
+Test steps:
+
+1. Goto wp-admin dashboard
+2. Goto post
+3. Create a new post
+4. Select distribute post
+5. Select the connected site
+6. click on distribute post
+
+
+**Expected Result**
+
+The post should be distributed to the connected site.
+
+<details>
+  <summary>Screenshot</summary>
+
+![image](https://github.com/10up/distributor/assets/67687255/06b34042-39cb-482a-aeee-fd11d372798c)
+
+</details>
