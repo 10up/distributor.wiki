@@ -192,33 +192,34 @@ The post should be distributed to the connected site.
 
 ### Uninstall distributor 
 
-Test Case 1 – Constant Prevents Deletion
-	•	Precondition: DT_REMOVE_ALL_DATA not defined
-	•	Steps: Install → Add Distributor options data → Deactivate & Uninstall
-	•	Expected Result: Data remains in DB, nothing is deleted
+**Test Case 1 – Constant Prevents Deletion**
+* Precondition: DT_REMOVE_ALL_DATA not defined
+* Test Steps: Install → Add Distributor options data → Deactivate & Uninstall
+* Expected Result: Data remains in DB, nothing is deleted
 
 
-Test Case 2 – Options Deleted on Uninstall
-	•	Precondition: DT_REMOVE_ALL_DATA = true
-	•	Steps: Install → Add Distributor options data → Deactivate & Uninstall
-	•	Expected Result: Distributor entries in options table are deleted, unrelated data untouched
+**Test Case 2 – Options Deleted on Uninstall**
+* Precondition: DT_REMOVE_ALL_DATA = true
+* Test Steps: Install → Add Distributor options data → Deactivate & Uninstall
+* Expected Result: Distributor entries in options table are deleted, unrelated data untouched
 
 
-Test Case 3 – Posts & Meta Preservation
-	•	Precondition: DT_REMOVE_ALL_DATA = true
-	•	Steps: Add posts (Subscriptions + other posts) → Uninstall plugin
-	•	Expected Result: Only Subscriptions-related posts/meta deleted, other posts remain
+**Test Case 3 – Posts & Meta Preservation**
+* Precondition: DT_REMOVE_ALL_DATA = true
+* Test step: Steps: Add posts (Subscriptions + other posts) → Uninstall plugin
+* Expected Result: Only Subscriptions-related posts/meta deleted, other posts remain
 
 
-Test Case 4 – Modal on Deactivation
-	•	Steps: Go to Plugins → Deactivate Distributor
-	•	Expected Result: Modal confirmation appears
+**Test Case 4 - Modal on Deactivation**
+* Test Steps: Go to Plugins → Deactivate Distributor
+* Expected Result: Modal confirmation appears
 
 
-Test Case 5 – No Modal on Sub-Sites
-	•	Precondition: Multisite active
-	•	Steps: On sub-site plugin screen → Deactivate Distributor
-	•	Expected Result: Modal does not appear
+**Test Case 5 – No Modal on Sub-Sites**
+* Precondition: Multisite active
+* Test Steps: On sub-site plugin screen → Deactivate Distributor
+* Expected Result: Modal does not appear		
+		
 
 
 <details>
